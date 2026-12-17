@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My CI CD Website</title>
+</head>
+<body>
+    <h1>Welcome to AWS CI/CD</h1>
+    <p>This website is deployed automatically!</p>
+</body>
+</html>
